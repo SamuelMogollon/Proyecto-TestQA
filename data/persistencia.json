@@ -1,0 +1,62 @@
+{
+    "usuarios": [
+        {
+            "id": "a1f5c2d4-8c3b-4e6a-9b0f-111111111111",
+            "documento": "100200300",
+            "nombre": "Ana Pérez",
+            "email": "ana.perez@example.com",
+            "rol": "CAMPER",
+            "estado": true
+        },
+        {
+            "id": "b2e6d3f5-9d4c-5f7b-0a1e-222222222222",
+            "documento": "200300400",
+            "nombre": "Carlos Gómez",
+            "email": "carlos.gomez@example.com",
+            "rol": "STAFF",
+            "estado": true
+        }
+    ],
+    "computadores": [
+        {
+            "id": "c3d7e4f6-0a5b-6c8d-1b2f-333333333333",
+            "serial": "SN-ABC-001",
+            "marca": "Lenovo",
+            "modelo": "ThinkPad X1",
+            "estado_actual": "DISPONIBLE"
+        },
+        {
+            "id": "d4e8f5a6-1b6c-7d9e-2c3g-444444444444",
+            "serial": "SN-DEF-002",
+            "marca": "Dell",
+            "modelo": "Latitude 7420",
+            "estado_actual": "EN_USO"
+        }
+    ],
+    "registros": [
+        {
+            "id": "e5f9a6b7-2c7d-8e0f-3d4h-555555555555",
+            "usuario_id": "a1f5c2d4-8c3b-4e6a-9b0f-111111111111",
+            "computador_id": "d4e8f5a6-1b6c-7d9e-2c3g-444444444444",
+            "fecha_salida": "2026-04-10T10:15:00",
+            "fecha_entrada": null
+        },
+        {
+            "id": "f6a0b7c8-3d8e-9f1g-4e5i-666666666666",
+            "usuario_id": "b2e6d3f5-9d4c-5f7b-0a1e-222222222222",
+            "computador_id": "c3d7e4f6-0a5b-6c8d-1b2f-333333333333",
+            "fecha_salida": "2026-04-09T14:30:00",
+            "fecha_entrada": "2026-04-09T16:45:00"
+        }
+    ],
+    "incidencias": [
+        {
+            "id": "g7b1c8d9-4e9f-0g2h-5f6j-777777777777",
+            "computador_id": "c3d7e4f6-0a5b-6c8d-1b2f-333333333333",
+            "tipo": "HARDWARE",
+            "descripcion": "Pantalla parpadea intermitentemente.",
+            "fecha_reporte": "2026-04-08T09:00:00",
+            "resuelto": false
+        }
+    ]
+}

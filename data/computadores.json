@@ -1,0 +1,14 @@
+[{
+	"id": "c3d7e4f6-0a5b-6c8d-1b2f-333333333333",
+	"serial": "SN-ABC-001",
+	"marca": "Lenovo",
+	"modelo": "ThinkPad X1",
+	"estado_actual": "DISPONIBLE"
+},
+{
+	"id": "d4e8f5a6-1b6c-7d9e-2c3g-444444444444",
+	"serial": "SN-DEF-002",
+	"marca": "Dell",
+	"modelo": "Latitude 7420",
+	"estado_actual": "EN_USO"
+}]

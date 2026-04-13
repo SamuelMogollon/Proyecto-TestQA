@@ -1,0 +1,18 @@
+[
+    {
+        "id": "a1f5c2d4-8c3b-4e6a-9b0f-111111111111",
+        "documento": "100200300",
+        "nombre": "Ana P\u00e9rez",
+        "email": "ana.perez@example.com",
+        "rol": "CAMPER",
+        "estado": true
+    },
+    {
+        "id": "b2e6d3f5-9d4c-5f7b-0a1e-222222222222",
+        "documento": "200300400",
+        "nombre": "Carlos G\u00f3mez",
+        "email": "carlos.gomez@example.com",
+        "rol": "STAFF",
+        "estado": true
+    }
+]
